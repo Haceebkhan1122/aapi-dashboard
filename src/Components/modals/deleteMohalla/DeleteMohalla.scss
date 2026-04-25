@@ -1,0 +1,85 @@
+@import "../../../assets/css/variable.scss";
+
+.deleteMohallaModal {
+    .modal-content {
+        width: 528px;
+        border-radius: 15px;
+        max-height: 630px;
+        overflow-y: auto;
+    }
+
+    .titleUcModal {
+        .modal-title.h4 {
+            color: #19B3B5;
+            font-family: "Anek Malayalam";
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 23.04px;
+        }
+    }
+
+    .disrtictModal {
+        text-align: center;
+
+        .MohallaText {
+            padding: 0 6rem;
+
+            p {
+                color: #000;
+                text-align: center;
+                font-family: "Anek Malayalam";
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: normal;
+                text-transform: uppercase;
+            }
+        }
+
+        .borderButton {
+            hr {
+                color: 1px solid #E2EAF0;
+                margin-top: 15px;
+            }
+        }
+
+        .button-wrapper {
+            display: flex;
+            justify-content: center;
+
+            .cancelButton {
+                border-radius: 100px;
+                border: 1px solid #19b3b5;
+                color: #19b3b5;
+                text-align: center;
+                font-family: "Anek Bangla";
+                font-size: 18px;
+                font-style: normal;
+                font-weight: 600;
+                line-height: normal;
+                width: 238px;
+                height: 50px;
+                margin-top: 10px;
+                margin-right: 15px;
+
+            }
+
+            .saveButton {
+                border-radius: 100px;
+                background: #19b3b5;
+                color: #fff;
+                text-align: center;
+                font-family: "Anek Bangla";
+                font-size: 18px;
+                font-style: normal;
+                font-weight: 600;
+                line-height: normal;
+                width: 238px;
+                height: 50px;
+                margin-top: 10px;
+            }
+        }
+
+    }
+}

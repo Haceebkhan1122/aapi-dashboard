@@ -1,0 +1,144 @@
+@import "../../../assets/css/variable.scss";
+
+.reportDetailsModal {
+  max-width: none;
+   
+  .modal-content {
+    width: 683px;
+    border-radius: 15px;
+    max-height: 630px;
+    overflow-y: auto;
+  }
+
+  .modal-header {
+    .modal-title {
+      color: $blue-color;
+      font-family: "Anek Malayalam";
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 23.04px;
+      /* 115.2% */
+    }
+  }
+
+  .modal-body {
+    padding: 0 24px 24px;
+
+    /* Top info */
+    .rdm__info {
+      display: flex;
+      justify-content: space-between;
+      margin-block: 20px;
+
+      .rdm__info-col {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+        gap: 12px;
+      }
+
+      .rdm__info-item {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+
+        .label {
+          color: #313131;
+          font-family: "Anek Malayalam";
+          font-size: 14px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 17.859px; /* 127.565% */
+        }
+
+        .value {
+          margin-top: 6px;
+          color: #313131;
+          font-family: "Anek Malayalam";
+          font-size: 14px;
+          font-style: normal;
+          font-weight: 300;
+          line-height: 17.859px;
+        }
+      }
+    }
+
+    /* Card */
+    .rdm__card {
+      border-radius: 13.6px;
+      background: #f6f7fb;
+
+      .rdm__card-title {
+        color: #313131;
+        font-family: "Anek Malayalam";
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        padding: 10px;
+      }
+    }
+
+    /* Table */
+    .rdm__table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+
+      thead {
+        background: #e2eaf0;
+        color: #6b7c84;
+
+        th {
+          padding: 10px;
+          color: var(--Black-4, #5e6366);
+          font-family: "Anek Malayalam";
+          font-size: 12px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+          text-wrap-mode: nowrap;
+        }
+      }
+
+      tbody {
+        tr {
+          border-bottom: 1px solid #d9d9d9;
+
+          &:last-child {
+            border-bottom: none;
+          }
+
+          td {
+            padding: 10px;
+            color: var(--Black-4, #5e6366);
+            font-family: "Anek Malayalam";
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            text-wrap-mode: nowrap;
+          }
+        }
+      }
+    }
+
+    /* Status badge */
+    .statusBadge {
+      display: flex;
+      padding: 2px 4px;
+      justify-content: center;
+      align-items: center;
+      gap: 6.579px;
+      border-radius: 2.632px;
+      font-family: "Anek Malayalam";
+      font-size: 9.868px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      width: 100%;
+    }
+  }
+}

@@ -1,0 +1,338 @@
+.patient-wrapper {
+  background: #f8fafb;
+}
+
+/* Card */
+.patient-card {
+  background: #ffffff;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.06);
+}
+
+.patient-card .conditionalFamilyName .titlename{
+  color: #19B3B5;
+font-family: "Anek Malayalam";
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+
+.patient-card .family-section-wrapper .columnsFamily{
+  margin: 10px 0;
+  display: flex;
+}
+
+.patient-card .family-section-wrapper h3{
+ color: #313131;
+font-family: "Anek Malayalam";
+font-size: 16px;
+font-style: normal;
+font-weight: 500;
+line-height: 17.859px; 
+}
+
+.patient-card .family-section-wrapper h5{
+color: #313131;
+font-family: "Anek Malayalam";
+font-size: 16px;
+font-style: normal;
+font-weight: 300;
+line-height: 17.859px;
+margin-left: 4px;
+}
+
+.patient-card .conditionalFamilyName .code{
+color: #313131;
+font-family: "Anek Malayalam";
+font-size: 16px;
+font-style: normal;
+font-weight: 300;
+line-height: 17.859px;
+}
+
+/* Header */
+.patient-header {
+  padding: 18px 24px;
+  border-bottom: 1px solid #eef2f4;
+}
+
+.patient-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: #0f172a;
+
+  span {
+    font-size: 13px;
+    color: #1e90a2;
+    font-weight: 500;
+  }
+}
+
+.patient-meta {
+  margin-top: 8px;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.patient-meta .updated {
+  color: #9ca3af;
+}
+
+/* Accordion overrides */
+.accordion-button {
+  background: transparent;
+  padding: 18px 22px;
+  font-weight: 600;
+  color: #1f2937;
+  box-shadow: none;
+}
+
+.accordion-button:not(.collapsed) {
+  background: none;
+}
+
+.accordion-button::after {
+  display: none;
+}
+
+.headerTop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.backButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  color: #64748b;
+}
+
+.headerTitleSection {
+  flex: 1;
+}
+
+.patientName {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 2px 0;
+  color: #0ea5e9;
+}
+
+.patientId {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 400;
+}
+
+.expandButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.patientDetails {
+  padding: 16px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+
+.detailsTitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748b;
+  margin: 0 0 16px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px 12px;
+}
+
+.detailItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.detailLabel {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 400;
+}
+
+.detailValue {
+  font-size: 13px;
+  color: #0f172a;
+  font-weight: 500;
+}
+
+.section-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  color: #000;
+  font-family: "Anek Malayalam";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.section-header::after {
+  content: "";
+  width: 24px;
+  height: 24px;
+  margin-left: 8px;
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  /* SVG as background-image */
+  background-image: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'>\
+<path d='M5.99883 9.37578L7.07383 8.30078L12.0238 13.2508L16.9738 8.30078L18.0488 9.37578L12.0238 15.4008L5.99883 9.37578Z' fill='%2319B3B5'/>\
+</svg>");
+
+  transform: rotate(180deg);
+  transition: transform 0.2s ease;
+}
+
+.accordion-button:not(.collapsed) .section-header::after {
+  transform: rotate(0deg);
+}
+
+/* Body */
+.accordion-body {
+  padding: 0 22px;
+}
+
+/* Details */
+.details-grid {
+  border-top: 1px solid #eef2f4;
+  padding: 16px;
+  background: #ffffff;
+  border-radius: 8px;
+}
+
+.patient-table{
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 14px;
+}
+
+.patient-table thead th {
+  text-align: left;
+  font-weight: 600;
+  padding: 14px 16px;
+color: #666;
+font-family: 'Inter';
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: 24px; /* 171.429% */
+letter-spacing: -0.312px;
+  border-bottom: 1px solid #e9eef2;
+}
+
+.patient-table tbody td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #eef2f4;
+color: #666;
+font-family: 'Inter';
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: 24px; /* 171.429% */
+letter-spacing: -0.312px;
+}
+
+.patient-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.status-badge {
+  background: #e6f7f2;
+  color: #00a67e;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.patient-table tbody tr:hover {
+  background: #fafcfd;
+}
+
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-self: start;
+  padding: 14px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+}
+
+.detail-label {
+  color: #5e6366;
+  font-family: "Anek Malayalam";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+  letter-spacing: -0.312px;
+  width: 100%;
+}
+
+.detail-value {
+  color: #5e6366;
+  font-family: "Anek Malayalam";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+  letter-spacing: -0.312px;
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .detail-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .accordion-button {
+    padding: 14px 16px;
+  }
+
+  .accordion-body {
+    padding: 10px 16px 18px;
+  }
+}

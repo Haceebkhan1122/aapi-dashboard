@@ -1,0 +1,305 @@
+.followWraper {
+    width: 100%;
+    border-radius: 14px;
+    background: #FFF;
+    box-shadow: 0 8px 20px 0 rgba(0, 40, 85, 0.06);
+    padding-bottom: 20px;
+
+    .twoButtons {
+        display: flex;
+        justify-content: flex-end;
+        gap: 16px;
+        padding-right: 1rem;
+
+        .CancelBtn {
+            border-radius: 30px;
+            border: 1px solid #19B3B5;
+            color: #19B3B5;
+            text-align: center;
+            font-family: "Anek Malayalam";
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: normal;
+            padding: 0.8rem 3rem;
+        }
+
+        .submitBtn {
+            border-radius: 30px;
+            background: #19B3B5;
+            color: #FFF;
+            text-align: center;
+            font-family: "Anek Malayalam";
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: normal;
+            padding: 0.8rem 3rem;
+
+        }
+    }
+
+    .titleWraperHead {
+        padding: 15px;
+        width: 100%;
+        padding: 17px 20px;
+        border-bottom: 1px solid #E2EAF0;
+        ;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+
+        .titleHead {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+
+            .backArrow {
+                background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='13' viewBox='0 0 8 13' fill='none'%3E%3Cpath d='M6.1499 11.4L0.899902 6.15002L6.1499 0.900024' stroke='%23313131' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: center;
+                display: block;
+                width: 9px;
+                height: 14px;
+                cursor: pointer;
+            }
+
+            h2 {
+                color: #19B3B5;
+                font-family: "Anek Malayalam";
+                font-size: 18px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 18.783px;
+
+                h5 {
+                    color: #000;
+                    font-family: "Anek Malayalam";
+                    font-size: 18px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: normal;
+                }
+            }
+        }
+
+        .date {
+            color: #8799AC;
+            font-family: "Anek Malayalam";
+            font-size: 15px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+        }
+    }
+
+    .accordionWraper {
+        .accordion {
+            .accordion-item {
+                border: none !important;
+                border-radius: 0px !important;
+
+                .iconsNdHeading{
+                    width: 100%;
+                    display: flex;
+                    justify-content: space-between;
+                }
+
+                .accordionArrowChev {
+                    width: 18px;
+                    height: 18px;
+                    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M5.99883 9.37578L7.07383 8.30078L12.0238 13.2508L16.9738 8.30078L18.0488 9.37578L12.0238 15.4008L5.99883 9.37578Z' fill='%2319B3B5'/%3E%3C/svg%3E");
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                    transition: transform 0.25s ease;
+                    transform: rotate(0deg);
+                }
+
+                .accordionArrowChev.open {
+                    transform: rotate(180deg);
+                }
+
+
+                .clinicicon {
+                    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cg clip-path='url(%23clip0_7046_30808)'%3E%3Cpath d='M18 3V4.5H19.5V9C19.5 9.79565 19.1839 10.5587 18.6213 11.1213C18.0587 11.6839 17.2957 12 16.5 12C15.7044 12 14.9413 11.6839 14.3787 11.1213C13.8161 10.5587 13.5 9.79565 13.5 9V4.5H15V3H12V9C12.0018 10.0624 12.3792 11.09 13.0654 11.9012C13.7517 12.7123 14.7025 13.2547 15.75 13.4325V15C15.75 16.1935 15.2759 17.3381 14.432 18.182C13.5881 19.0259 12.4435 19.5 11.25 19.5C10.0565 19.5 8.91194 19.0259 8.06803 18.182C7.22411 17.3381 6.75001 16.1935 6.75001 15V13.3934C7.457 13.2109 8.07315 12.7768 8.48296 12.1724C8.89277 11.5681 9.0681 10.835 8.9761 10.1107C8.88409 9.38631 8.53106 8.72038 7.98318 8.23768C7.4353 7.75499 6.73019 7.48869 6.00001 7.48869C5.26983 7.48869 4.56471 7.75499 4.01683 8.23768C3.46895 8.72038 3.11592 9.38631 3.02392 10.1107C2.93191 10.835 3.10725 11.5681 3.51706 12.1724C3.92687 12.7768 4.54301 13.2109 5.25001 13.3934V15C5.25001 16.5913 5.88215 18.1174 7.00737 19.2426C8.13258 20.3679 9.65871 21 11.25 21C12.8413 21 14.3674 20.3679 15.4926 19.2426C16.6179 18.1174 17.25 16.5913 17.25 15V13.4325C18.2975 13.2547 19.2483 12.7123 19.9346 11.9012C20.6208 11.09 20.9982 10.0624 21 9V3H18ZM4.50001 10.5C4.50001 10.2033 4.58798 9.91332 4.7528 9.66665C4.91762 9.41997 5.15189 9.22771 5.42598 9.11418C5.70007 9.00065 6.00167 8.97094 6.29264 9.02882C6.58361 9.0867 6.85089 9.22956 7.06067 9.43934C7.27045 9.64912 7.41331 9.91639 7.47119 10.2074C7.52906 10.4983 7.49936 10.7999 7.38583 11.074C7.27229 11.3481 7.08004 11.5824 6.83336 11.7472C6.58669 11.912 6.29668 12 6.00001 12C5.60232 11.9995 5.22106 11.8414 4.93985 11.5602C4.65865 11.2789 4.50046 10.8977 4.50001 10.5Z' fill='%2319B3B5' stroke='%2319B3B5' stroke-width='0.25'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_7046_30808'%3E%3Crect width='24' height='24' fill='white'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E");
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                    background-position: center;
+                    display: block;
+                    width: 24px;
+                    height: 24px;
+                    margin-right: 6px;
+                }
+
+                .accordion-button {
+                    background: #FFF;
+                    justify-content: space-between;
+                    box-shadow: none;
+                    border-bottom: 1px solid #E2EAF0 !important;
+
+                    .cll {
+                        color: #19B3B5;
+                        font-family: "Anek Malayalam";
+                        font-size: 16px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: normal;
+                        text-transform: uppercase;
+                    }
+
+                    h4 {
+                        color: #000;
+                        font-family: "Anek Malayalam";
+                        font-size: 16px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: normal;
+                        text-transform: uppercase;
+                    }
+
+                    span {
+                        color: #000;
+                        font-size: 18px;
+                        font-style: normal;
+                        font-weight: 500;
+                        line-height: normal;
+                        background-color: transparent;
+                        padding: 0;
+                    }
+
+                    &::after {
+                        position: absolute;
+                        right: 17px;
+                        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M5.99883 9.37578L7.07383 8.30078L12.0238 13.2508L16.9738 8.30078L18.0488 9.37578L12.0238 15.4008L5.99883 9.37578Z' fill='%2319B3B5'/%3E%3C/svg%3E");
+                    }
+                }
+
+                .accordion-body {
+                    padding-top: 0;
+                    padding-top: 20px;
+                }
+            }
+        }
+    }
+}
+
+
+.titleAccordSub {
+    color: #313131;
+    font-family: "Anek Malayalam";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin: 10px 0px;
+}
+
+.titleAccordSubLabel {
+    color: #313131;
+    font-family: "Anek Malayalam";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: start;
+    margin: 10px 0px;
+}
+
+.wraper-ra {
+    gap: 17px;
+}
+
+.iccc {
+    color: #000;
+    font-family: "Anek Malayalam";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.single_field {
+    input {
+        background-color: #F2F9FF;
+        ;
+        border-radius: 25px;
+        border: none;
+        outline: none;
+
+        &:focus {
+            background-color: #F2F9FF;
+            border: none;
+            outline: none;
+        }
+    }
+}
+
+
+.single_field .otherBarriers {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: 47px;
+    border-radius: 25px;
+    color: var(--Black-4, #5E6366);
+    font-family: "Anek Malayalam";
+    font-size: 16px;
+    font-style: normal;
+    margin-top: 0.6rem;
+    font-weight: 300;
+    resize: none;
+    background: #F2F9FF;
+    vertical-align: middle;
+    padding-top: 6px !important;
+}
+
+.single_field textarea {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: 43px;
+    flex-direction: column;
+    gap: 8.492px;
+    border-radius: 25px;
+    color: var(--Black-4, #5E6366);
+    font-family: "Anek Malayalam";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    resize: none;
+    background: #F2F9FF;
+    vertical-align: middle;
+    padding-top: 8px !important;
+
+    &:focus {
+        background: #F2F9FF;
+    }
+
+    &:active {
+        background: #F2F9FF;
+    }
+}
+
+.allSom {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.single_field {
+    margin-bottom: 17px;
+
+    p {
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        text-overflow: ellipsis;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        width: 66%;
+    }
+}

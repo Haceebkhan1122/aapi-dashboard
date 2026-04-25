@@ -1,0 +1,167 @@
+@import "../../../../assets/css/variable.scss";
+
+.AapisComp {
+  .button_topWrap {
+    display: flex;
+    width: 120px;
+    height: 40px;
+    padding: 15.597px 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 8.209px;
+    border-radius: 106.716px;
+    border: 0.821px solid #0f75bc;
+    color: #0f75bc;
+    text-align: center;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+  }
+
+  .button_topWrapBlue {
+    display: flex;
+    height: 40px;
+    width: 80;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 106.716px;
+    background: #0f75bc;
+    color: #fff;
+    text-align: center;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+  }
+
+  .filterLabel {
+    color: #000;
+    font-family: "Anek Malayalam";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    cursor: pointer;
+  }
+
+  .tableWrapper {
+    .table {
+      th {
+        white-space: nowrap;
+        min-width: unset;
+        color: #000;
+        font-family: "Anek Malayalam";
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+      }
+
+      td {
+        min-width: unset;
+        white-space: nowrap;
+        color: #8799ac;
+        font-family: "Anek Malayalam";
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+      }
+
+      .statusBadge {
+        display: flex;
+        padding: 5px 4px;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        font-family: "Anek Malayalam";
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        border-radius: 4px;
+      }
+
+      /* Active */
+      .statusBadge.active {
+        background: rgba(25, 179, 181, 0.1);
+        color: #19b3b5;
+      }
+
+      /* Inactive */
+      .statusBadge.inactive {
+        background: rgba(248, 146, 51, 0.1);
+        color: #f89233;
+      }
+    }
+
+    .table-description {
+      display: flex;
+      width: 300px;
+      text-wrap-mode: wrap;
+    }
+  }
+
+  .bottomBarBtnsAapis {
+    width: 100%;
+    height: 71px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    border-top: 0.4px solid #d3dee9;
+    background-color: #fff;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 22px;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+
+    .refreshButton {
+      display: flex;
+      width: auto;
+      height: 40px;
+      padding: 10px 16px;
+      align-items: center;
+      gap: 10px;
+      border-radius: 100px;
+      border: 1px solid #19b3b5;
+      color: #212121;
+      font-family: "Anek Malayalam";
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+    }
+
+    .addButton {
+      display: flex;
+      width: 205px;
+      height: 44px;
+      padding: 8px 0;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      border-radius: 30px;
+      background: #19b3b5;
+      color: #fff;
+      text-align: center;
+      font-family: "Anek Malayalam";
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+      border: none;
+      outline: none;
+    }
+  }
+}

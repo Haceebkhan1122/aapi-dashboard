@@ -1,0 +1,308 @@
+@import '../../../assets/css/variable.scss';
+
+.AllTabFollowUpComp {
+    .button_topWrap {
+        display: flex;
+        width: 120px;
+        height: 40px;
+        padding: 15.597px 10px;
+        justify-content: center;
+        align-items: center;
+        gap: 8.209px;
+        border-radius: 106.716px;
+        border: 0.821px solid #0F75BC;
+        color: #0F75BC;
+        text-align: center;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+
+    .button_topWrapBlue {
+        display: flex;
+        height: 40px;
+        width: 80;
+        padding: 10px;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        border-radius: 106.716px;
+        background: #0F75BC;
+        color: #FFF;
+        text-align: center;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+
+    .filterLabel {
+        color: #000;
+        font-family: "Anek Malayalam";
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        cursor: pointer;
+    }
+
+    .clearFilter {
+        color: #0F75BC;
+        font-family: "Anek Malayalam";
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration-line: underline;
+        text-decoration-style: solid;
+        text-decoration-skip-ink: none;
+        text-decoration-thickness: auto;
+        text-underline-offset: auto;
+        text-underline-position: from-font;
+        cursor: pointer;
+    }
+
+    .tableWrapper {
+        .table {
+            th {
+                white-space: nowrap;
+                min-width: unset;
+            }
+
+            td {
+                min-width: unset;
+                white-space: nowrap;
+            }
+        }
+
+        .table-description {
+            display: flex;
+            width: 300px;
+            text-wrap-mode: wrap;
+
+        }
+    }
+
+    // .bottomBarBtnsAllTabFollowUp {
+    //     width: 100%;
+    //     height: 71px;
+    //     position: absolute;
+    //     bottom: 0;
+    //     left: 0;
+    //     border-top: 0.4px solid #D3DEE9;
+    //     background-color: #FFF;
+    //     display: flex;
+    //     justify-content: end;
+    //     align-items: center;
+    //     gap: 22px;
+    //     padding: 22px;
+    //     display: flex;
+    //     justify-content: space-between;
+    //     align-items: center;
+
+    //     button {
+    //         display: flex;
+    //         width: 130px;
+    //         height: 40px;
+    //         padding: 8px 0px;
+    //         justify-content: center;
+    //         align-items: center;
+    //         gap: 10px;
+    //         border-radius: 30px;
+    //         box-shadow: 0px 4px 20px 0px rgba(15, 117, 188, 0.30);
+    //         text-align: center;
+    //         font-family: "Anek Malayalam";
+    //         font-size: 12px;
+    //         font-style: normal;
+    //         font-weight: 700;
+    //         line-height: normal;
+    //         color: #0F75BC;
+    //         border: 1px solid #0F75BC;
+    //         text-transform: uppercase;
+    //     }
+    // }
+
+      .bottomBarBtnsAllTabFollowUp {
+    width: 100%;
+    height: 71px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    border-top: 0.4px solid #d3dee9;
+    background-color: #fff;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 22px;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+
+    .refreshButton {
+      display: flex;
+      width: auto;
+      height: 40px;
+      padding: 10px 16px;
+      align-items: center;
+      gap: 10px;
+      border-radius: 100px;
+      border: 1px solid #19b3b5;
+      color: #212121;
+      font-family: "Anek Malayalam";
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+    }
+}
+    
+}
+
+
+.status_badge {
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;border-radius: 4px;
+}
+
+// .badge_orange {
+//     background-color: #FFF3E0;
+//     color: #FF9800;
+// }
+
+.badge_manual {
+    background: rgba(189, 134, 207, 0.10);
+    color: #BD86CF;
+}
+
+.badge_completed {
+    background: rgba(25, 179, 181, 0.10);
+    color: #19B3B5;
+}
+
+.badge_aapi {
+    color: #4AB519;
+    background: rgba(74, 181, 25, 0.10);
+}
+
+.badge_robo {
+    color: #F2C14F;
+    background: rgba(255, 211, 127, 0.10);
+}
+
+.badge_purple {
+    background-color: #F3E5F5;
+    color: #9C27B0;
+}
+
+.badge_cyan {
+    background-color: #E0F7FA;
+    color: #00BCD4;
+}
+
+.badge_blue {
+    background-color: #E3F2FD;
+    color: #2196F3;
+}
+
+.badge_green {
+    background-color: #E8F5E9;
+    color: #4CAF50;
+}
+
+/* Action Buttons */
+.btn_table_action {
+    border: none;
+    padding: 5px 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: white;
+}
+
+.log_btn {
+    display: flex;
+height: 20px;
+padding: 15px;
+justify-content: center;
+align-items: center;
+gap: 15px;
+border-radius: 20px;
+background: #19B3B5;
+color: #FFF;
+text-align: center;
+font-family: "Anek Malayalam";
+font-size: 13px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;}
+
+/* Teal color */
+.form_btn {
+    display: flex;
+height: 20px;
+padding: 15px;
+justify-content: center;
+align-items: center;
+gap: 15px;color: #FFF;
+text-align: center;
+font-family: "Anek Malayalam";
+font-size: 13px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+border-radius: 20px;
+background: #0F345A;
+}
+
+
+
+/* Dark blue color */
+
+
+.rotIcin {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M12.0391 19.5C9.94523 19.5 8.17181 18.7736 6.71881 17.3207C5.26565 15.8679 4.53906 14.0948 4.53906 12.0015C4.53906 9.90817 5.26565 8.13458 6.71881 6.68075C8.17181 5.22692 9.94523 4.5 12.0391 4.5C13.2082 4.5 14.3146 4.75992 15.3583 5.27975C16.4018 5.79975 17.2697 6.53342 17.9621 7.48075V4.5H19.4621V10.6152H13.3468V9.1155H17.2968C16.7698 8.15 16.039 7.38942 15.1043 6.83375C14.1698 6.27792 13.1481 6 12.0391 6C10.3724 6 8.95573 6.58333 7.78906 7.75C6.6224 8.91667 6.03906 10.3333 6.03906 12C6.03906 13.6667 6.6224 15.0833 7.78906 16.25C8.95573 17.4167 10.3724 18 12.0391 18C13.3224 18 14.4807 17.6333 15.5141 16.9C16.5474 16.1667 17.2724 15.2 17.6891 14H19.2698C18.816 15.632 17.9221 16.9567 16.5881 17.974C15.2541 18.9913 13.7377 19.5 12.0391 19.5Z' fill='%2319B3B5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: block;
+    width: 24px;
+        height: 24px;
+        flex-shrink: 0;
+}
+
+
+.refreshBtn {
+    color: #212121 !important;
+        font-family: "Anek Malayalam";
+        font-size: 14px !important;
+        font-style: normal;
+        font-weight: 400 !important;
+        line-height: normal;
+        border-radius: 100px;
+            border: 1px solid #19B3B5 !important;
+            padding: 0 12px;
+}
+
+
+.search_iconn {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Ccircle cx='11.5' cy='10.5' r='6.5' stroke='%2319B3B5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 16L20 20' stroke='%2319B3B5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat : no-repeat;
+    background-size : cover;
+    background-position : center;
+    display : block;
+    width: 24px;
+height: 24px;
+}
+
+
